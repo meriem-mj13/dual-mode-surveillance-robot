@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pio/
+build/
+*.mp4
+*.avi
+*.pt
+*.onnx
+runs/
+*.bak
+~$*
