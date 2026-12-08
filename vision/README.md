@@ -1,3 +1,3 @@
-# Computer Vision
+# Vision
 
-Python and YOLOv8 person detection running on the laptop.
+Python scripts for YOLOv8 person detection on the laptop: recorded video first, then the ESP32-CAM stream.
